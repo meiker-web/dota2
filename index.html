@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dota 2 para Principiantes | Guía Básica 2025</title>
+  <meta name="description" content="Guía básica de Dota 2 para jugadores nuevos: roles, ítems, laning, warding y consejos esenciales."/>
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+      --primary: #e74c3c;
+      --dark: #1a1a1a;
+      --light: #f5f5f5;
+      --gray: #2c3e50;
+    }
+    
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: linear-gradient(135deg, #1a1a1a 0%, #2c3e50 100%);
+      color: #eee;
+      line-height: 1.6;
+    }
+    
+    header {
+      background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://wallpaperaccess.com/full/203561.jpg') center/cover no-repeat;
+      height: 90vh;
+      min-height: 500px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: relative;
+    }
+    
+    header::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(231, 76, 60, 0.4);
+    }
+    
+    .header-content {
+      position: relative;
+      z-index: 2;
+      max-width: 900px;
+      padding: 2rem;
+    }
+    
+    h1 {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 4.5rem;
+      color: var(--primary);
+      text-shadow: 0 0 20px rgba(231,76,60,0.8);
+      margin-bottom: 1rem;
+    }
+    
+    .subtitle {
+      font-size: 1.8rem;
+      margin-bottom: 2rem;
+    }
+    
+    .btn {
+      display: inline-block;
+      background: var(--primary);
+      color: white;
+      padding: 1rem 2rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: all 0.3s;
+    }
+    
+    .btn:hover { transform: scale(1.1); box-shadow: 0 0 20px rgba(231,76,60,0.6); }
+    
+    main { padding: 4rem 2rem; max-width: 1200px; margin: 0 auto; }
+    
+    section { margin-bottom: 5rem; }
+    
+    h2 {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 2.8rem;
+      color: var(--primary);
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+    
+    .roles-grid, .items-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+    
+    .card {
+      background: rgba(255,255,255,0.1);
+      border-radius: 15px;
+      padding: 2rem;
+      text-align: center;
+      transition: transform 0.3s;
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+    
+    .card:hover { transform: translateY(-10px); }
+    
+    .card img {
+      width: 80px;
+      height: 80px;
+      margin-bottom: 1rem;
+    }
+    
+    .tips {
+      background: rgba(231,76,60,0.15);
+      padding: 2rem;
+      border-radius: 15px;
+      border-left: 5px solid var(--primary);
+    }
+    
+    footer {
+      background: #111;
+      text-align: center;
+      padding: 3rem;
+      font-size: 0.9rem;
+    }
+    
+    @media (max-width: 768px) {
+      h1 { font-size: 3rem; }
+      .subtitle { font-size: 1.4rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-content">
+      <h1>DOTA 2</h1>
+      <p class="subtitle">Guía Básica para Principiantes 2025</p>
+      <p>Aprende lo esencial para dejar de feedear y empezar a ganar partidas</p>
+      <a href="#roles" class="btn">¡Empezar ahora!</a>
+    </div>
+  </header>
+
+  <main>
+    
+    <!-- Roles -->
+    <section id="roles">
+      <h2>Los 5 Roles Básicos</h2>
+      <div class="roles-grid">
+        <div class="card">
+          <img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/icons/position_carry.svg" alt="Carry"/>
+          <h3>1 - Carry (Pos 1)</h3>
+          <p>El que farmea todo el juego y luego destroza al equipo enemigo en el late game. Ejemplos: Anti-Mage, Faceless Void, Juggernaut.</p>
+        </div>
+        <div class="card">
+          <img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/icons/position_midlane.svg" alt="Mid"/>
+          <h3>2 - Mid (Pos 2)</h3>
+          <p>Va solo en la línea del medio. Necesita ganar su lane y tener nivel alto. Ejemplos: Storm Spirit, Queen of Pain, Shadow Fiend.</p>
+        </div>
+        <div class="card">
+          <img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/icons/position_offlane.svg" alt="Offlane"/>
+          <h3>3 - Offlane (Pos 3)</h3>
+          <p>Línea difícil. Héroes tanques que sobreviven presión. Ejemplos: Mars, Tidehunter, Centaur.</p>
+        </div>
+        <div class="card">
+          <img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/icons/position_support.svg" alt="Support 4"/>
+          <h3>4 - Soft Support</h3>
+          <p>Ayuda al offlaner, hace roams y presión temprana. Ejemplos: Tusk, Earth Spirit, Mirana.</p>
+        </div>
+        <div class="card">
+          <img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/icons/position_support.svg" alt="Support 5"/>
+          <h3>5 - Hard Support</h3>
+          <p>El más pobre. Compra wards, salva al carry y muere por el equipo. Ejemplos: Crystal Maiden, Ogre Magi, Lich.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ítems básicos -->
+    <section>
+      <h2>Ítems que TODO principiante debe conocer</h2>
+      <div class="items-grid">
+        <div class="card">
+          <h3>Magic Wand</h3>
+          <p>Barato, da vida y maná al usar stick + cargas. ¡Siempre cómpralo!</p>
+        </div>
+        <div class="card">
+          <h3>Tango / Salve / Mango</h3>
+          <p>Regeneración al inicio. Nunca salgas sin ellos.</p>
+        </div>
+        <div class="card">
+          <h3>Observer Ward & Sentry</h3>
+          <p>El support 5 siempre debe tener visión. ¡Coloca wards!</p>
+        </div>
+        <div class="card">
+          <h3>Boots of Speed → Tranquil / Power Treads / Arcane</h3>
+          <p>Primera compra grande. Depende del héroe.</p>
+        </div>
+        <div class="card">
+          <h3>Smoke of Deceit</h3>
+          <p>Para gankear juntos. ¡Úsenlo siempre!</p>
+        </div>
+        <div class="card">
+          <h3>Town Portal Scroll (TP)</h3>
+          <p>Nunca te quedes sin TP. Salva vidas y gana peleas.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Consejos clave -->
+    <section>
+      <h2>10 Consejos de Oro para Subir MMR rápido</h2>
+      <div class="tips">
+        <ol>
+          <li><strong>No compres 5 carries</strong> en la misma partida (sí, pasa mucho en low MMR).</li>
+          <li><strong>Mira el minimapa cada 5-10 segundos.</strong></li>
+          <li><strong>Si eres support, coloca wards y dewardea.</strong></li>
+          <li><strong>No robes farm a tu carry</strong> (ni last hits ni creeps de jungla).</li>
+          <li><strong>Compra TP siempre</strong> después del minuto 10.</li>
+          <li><strong>Si no sabes qué hacer → farmea.</strong></li>
+          <li><strong>No pelees sin visión.</strong></li>
+          <li><strong>Aprende 2-3 héroes por rol</strong> y spamealos.</li>
+          <li><strong>Usa el chat de voz con respeto</strong> (o mutea a los tóxicos).</li>
+          <li><strong>¡Diviértete! Dota es un juego, no un trabajo.</strong></li>
+        </ol>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Guía creada con ❤️ para la comunidad hispana de Dota 2 | Noviembre 2025</p>
+    <p>¿Quieres más guías avanzadas? Sígueme en Twitch o YouTube cuando las suba :)</p>
+  </footer>
+
+</body>
+</html>
